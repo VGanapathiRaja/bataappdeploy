@@ -162,7 +162,7 @@ export default function Mainpage() {
                         <Col md={4}>
                             <div className="feature-box">
                                 <div className="feature-icon">♧</div>
-                                <h5>Fast Delivery</h5>
+                                <h5>Fast Delivery hii team by pria</h5>
                                 <p>Get your favourite products delivered.</p>
                             </div>
                         </Col>
