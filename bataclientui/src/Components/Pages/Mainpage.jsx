@@ -154,7 +154,7 @@ export default function Mainpage() {
                         <Col md={4}>
                             <div className="feature-box">
                                 <div className="feature-icon">✦</div>
-                                <h5>Premium Quality vgr team</h5>
+                                <h5>Premium Quality vgr team hiiiiii</h5>
                                 <p>Carefully selected quality products.</p>
                             </div>
                         </Col>
